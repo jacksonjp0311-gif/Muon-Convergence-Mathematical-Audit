@@ -1,0 +1,14 @@
+test_fixed_spd_preconditioner_uses_conservative_global_constants (test_audit.CorrectedRateTests.test_fixed_spd_preconditioner_uses_conservative_global_constants) ... ok
+test_nonuniform_preconditioner_product_converges (test_audit.CorrectedRateTests.test_nonuniform_preconditioner_product_converges) ... ok
+test_approximate_factorization_does_not_guarantee_improvement (test_audit.KroneckerTests.test_approximate_factorization_does_not_guarantee_improvement) ... ok
+test_exact_full_rank_model_has_strict_improvement_when_B_anisotropic (test_audit.KroneckerTests.test_exact_full_rank_model_has_strict_improvement_when_B_anisotropic) ... ok
+test_rank_deficiency_breaks_spd_inverse_square_root_assumption (test_audit.KroneckerTests.test_rank_deficiency_breaks_spd_inverse_square_root_assumption) ... ok
+test_global_curvature_bounds (test_audit.ScalarWitnessTests.test_global_curvature_bounds) ... ok
+test_lemma_1_i_counterexample (test_audit.ScalarWitnessTests.test_lemma_1_i_counterexample) ... ok
+test_lemma_1_ii_counterexample (test_audit.ScalarWitnessTests.test_lemma_1_ii_counterexample) ... ok
+test_theorem_4_one_step_counterexample (test_audit.ScalarWitnessTests.test_theorem_4_one_step_counterexample) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.007s
+
+OK

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this audit, cite the versioned research package."
+title: "Independent Mathematical Audit of Muon Convergence Theory"
+authors:
+  - family-names: Jackson
+    given-names: James Paul
+version: 1.0.0
+date-released: 2026-12-03
+abstract: >-
+  Independent mathematical audit of global convergence inequalities and
+  Kronecker-factor rate claims in arXiv:2605.13079v1.

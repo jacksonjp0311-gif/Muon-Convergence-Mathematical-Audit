@@ -1,0 +1,195 @@
+{
+  "fixed_preconditioner": {
+    "H": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        4.0
+      ]
+    ],
+    "L": 4.0,
+    "P": [
+      [
+        0.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.25
+      ]
+    ],
+    "alpha_P_conservative": 0.25,
+    "beta_P_conservative": 2.0,
+    "eigenvalues_P_half_H_P_half": [
+      0.5000000000000001,
+      1.0
+    ],
+    "final_gap": 0.78125,
+    "guaranteed_factor": 0.875,
+    "initial_gap": 2.5,
+    "lambda_max_P": 0.5,
+    "lambda_min_P": 0.25,
+    "mu": 1.0,
+    "observed_ratio": 0.3125,
+    "step_eta": 0.5,
+    "x0": [
+      1.0,
+      1.0
+    ],
+    "x1": [
+      0.75,
+      0.5
+    ]
+  },
+  "kronecker": {
+    "approximate_model_counterexample": {
+      "B_hat": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.01
+        ]
+      ],
+      "H_true": [
+        [
+          1.02,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "gd_ratio": 0.9803921568627451,
+      "preconditioned_ratio": 0.9755266570686167,
+      "preconditioner_is_not_guaranteed_to_improve": true,
+      "spectral_norm_error": 0.020000000000000018,
+      "strict_improvement": false
+    },
+    "exact_model": {
+      "A": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.0
+        ]
+      ],
+      "B": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          9.0
+        ]
+      ],
+      "eigenvalues_H": [
+        1.0,
+        3.0,
+        9.0,
+        27.0
+      ],
+      "eigenvalues_preconditioned_H": [
+        1.0,
+        3.0,
+        3.0,
+        8.999999999999998
+      ],
+      "gd_ratio": 0.037037037037037035,
+      "lambda_ratio_A": 0.3333333333333333,
+      "lambda_ratio_B": 0.1111111111111111,
+      "preconditioned_ratio": 0.11111111111111113,
+      "strict_improvement": true
+    },
+    "rank_deficient_case": {
+      "B": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "dimension": 2,
+      "inverse_square_root_defined_as_spd": false,
+      "positive_definite": false,
+      "rank": 1
+    }
+  },
+  "package": "Muon Convergence Mathematical Audit",
+  "scalar_counterexamples": {
+    "global_bounds": {
+      "PL_parameter_mu": 0.5,
+      "curvature_range": [
+        0.5,
+        1.5
+      ],
+      "minimizer": 0.0,
+      "minimum_value": 0.0,
+      "smoothness_L": 1.5,
+      "strong_convexity_mu": 0.5
+    },
+    "lemma_1_i_at_pi": {
+      "P": 0.3183098861837907,
+      "curvature": 0.5,
+      "exact_rhs_expression": "1-pi^2/4",
+      "gradient": 3.141592653589793,
+      "lhs_f_xprime": 0.0,
+      "rhs_proposed_global_upper_bound": -1.4674011002723395,
+      "tilde_beta": 0.15915494309189535,
+      "violation_lhs_minus_rhs": 1.4674011002723395,
+      "x": 3.141592653589793,
+      "x_prime": 0.0
+    },
+    "lemma_1_ii_at_2pi": {
+      "P": 0.15915494309189535,
+      "curvature": 1.5,
+      "exact_lhs_expression": "pi",
+      "exact_rhs_expression": "3*pi/2",
+      "gradient": 6.283185307179586,
+      "lhs_half_gradient_P_norm_squared": 3.141592653589793,
+      "objective_gap": 19.739208802178716,
+      "rhs_proposed_PL_bound": 4.71238898038469,
+      "tilde_alpha": 0.238732414637843,
+      "violation_rhs_minus_lhs": 1.5707963267948966,
+      "x": 6.283185307179586
+    },
+    "objective": "f(x)=x^2/2+(1-cos(x))/2",
+    "theorem_4_one_step_at_pi": {
+      "claimed_factor": 0.0,
+      "claimed_upper_bound_after_one_step": 0.0,
+      "eta": 6.283185307179586,
+      "exact_loss_after_update": "pi^2/2+1 > 0",
+      "exact_x_after_update": "-pi",
+      "loss_after": 5.934802200544679,
+      "loss_before": 5.934802200544679,
+      "tilde_alpha": 0.15915494309189535,
+      "tilde_beta": 0.15915494309189535,
+      "x_after_update": -3.141592653589793
+    }
+  },
+  "variable_preconditioner": {
+    "L": 4.0,
+    "criterion": "sum(mu*lambda_min(P_t)/(L*lambda_max(P_t))) diverges; product tends to zero",
+    "eta_t": "1/(L*lambda_max(P_t))=1/4",
+    "lambda_min_over_lambda_max_P_t": "1/(t+1)",
+    "mu": 1.0,
+    "product_of_guaranteed_factors": 0.1451026997166246,
+    "steps": 1000,
+    "sum_contraction_increments": 1.8713677151375863
+  },
+  "verification_mode": "deterministic synthetic calculations; NumPy eigensolvers",
+  "version": "1.0.0"
+}
